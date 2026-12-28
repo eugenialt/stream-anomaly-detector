@@ -1,5 +1,13 @@
+# виртуальное окружение
 .venv/
+
+# кэш Python и тестов
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# служебные файлы установки
+*.egg-info/
+
+# системный файл macOS
 .DS_Store
